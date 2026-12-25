@@ -31,7 +31,7 @@ export default function RiderLogin() {
 
       <button
         type="button"
-        className="w-full bg-blue-500 text-white font-semibold py-2.5 rounded-lg"
+        className="w-full bg-blue-700 text-white font-semibold py-2.5 rounded-lg"
       >
         Login As Rider
       </button>
