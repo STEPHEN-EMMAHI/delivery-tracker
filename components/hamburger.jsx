@@ -10,7 +10,7 @@ export default function Hamburger({ children }) {
         <button
           type="button"
           aria-label="open menu"
-          className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 p-2 rounded-md"
+          className="cursor-pointer flex h-10 w-10 flex-col items-center justify-center gap-1.5 p-2 rounded-md"
           onClick={() => setIsOpen(true)}
         >
           <span className="h-0.5 w-6 bg-black"></span>
@@ -27,7 +27,7 @@ export default function Hamburger({ children }) {
       <aside
         aria-hidden={!isOpen}
         inert={!isOpen}
-        className={`fixed inset-y-0 right-0 z-50 h-screen w-[80%] bg-white p-6 shadow-xl transition-transform duration-300 ease-out ${isOpen ? "translate-x-0" : "translate-x-full"}`}
+        className={`fixed inset-y-0 right-0 z-50 h-screen w-[70%] bg-white p-6 shadow-xl transition-transform duration-300 ease-out ${isOpen ? "translate-x-0" : "translate-x-full"}`}
       >
         {children}
       </aside>
