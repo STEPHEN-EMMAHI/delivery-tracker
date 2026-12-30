@@ -8,7 +8,7 @@ export default function LoginRoleTabs() {
   return (
     <>
       {/* Segmented Toggle Bar */}
-      <div className="grid grid-cols-2 bg-gray-100 rounded-xl my-6">
+      <div className="grid grid-cols-2 items-center gap-2 bg-gray-100 rounded-xl my-6 text-sm">
         <Link
           href="/login/admin"
           className={`py-2 text-center rounded-lg transition-colors ${
